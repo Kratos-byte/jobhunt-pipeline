@@ -1,0 +1,26 @@
+{
+  "job_id": "ashby_98152d45d2a6bbd1",
+  "source": "ashby",
+  "company": "replit",
+  "title": "Software Engineer, Enterprise Platform",
+  "location": "Foster City, CA",
+  "apply_url": "https://jobs.ashbyhq.com/replit/7b4bc2fe-5860-4f56-8746-aabb852cf0e1/application",
+  "post_url": "",
+  "match_score": 67.4,
+  "matched_skills": [
+    "oauth",
+    "rest",
+    "typescript"
+  ],
+  "rationale": "Role hits: ['software engineer']; matched skills (3): oauth, rest, typescript.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear replit Hiring Team,\n\nI am excited to apply for the Software Engineer, Enterprise Platform position at replit. Based on my experience with oauth, rest, typescript, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['software engineer']; matched skills (3): oauth, rest, typescript.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}

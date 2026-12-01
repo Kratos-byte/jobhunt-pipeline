@@ -1,0 +1,26 @@
+{
+  "job_id": "greenhouse_3ab53e7a4dd9fd63",
+  "source": "greenhouse",
+  "company": "vercel",
+  "title": "Customer Support Engineer",
+  "location": "Remote - Australia",
+  "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004",
+  "post_url": "",
+  "match_score": 61.8,
+  "matched_skills": [
+    "ci/cd",
+    "node.js",
+    "react"
+  ],
+  "rationale": "Role hits: ['general']; matched skills (3): ci/cd, node.js, react.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear vercel Hiring Team,\n\nI am excited to apply for the Customer Support Engineer position at vercel. Based on my experience with ci/cd, node.js, react, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['general']; matched skills (3): ci/cd, node.js, react.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}

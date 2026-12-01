@@ -1,0 +1,25 @@
+{
+  "job_id": "greenhouse_131530561f719227",
+  "source": "greenhouse",
+  "company": "gitlab",
+  "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog ",
+  "location": "Remote, United Kingdom",
+  "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
+  "post_url": "",
+  "match_score": 70.3,
+  "matched_skills": [
+    "rest",
+    "sql"
+  ],
+  "rationale": "Role hits: ['backend engineer']; matched skills (2): rest, sql.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear gitlab Hiring Team,\n\nI am excited to apply for the Backend Engineer (Ruby), AI Engineering: AI Catalog  position at gitlab. Based on my experience with rest, sql, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['backend engineer']; matched skills (2): rest, sql.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}

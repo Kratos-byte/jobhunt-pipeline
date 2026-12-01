@@ -1,0 +1,25 @@
+{
+  "job_id": "greenhouse_9329cbbc10029ca7",
+  "source": "greenhouse",
+  "company": "gitlab",
+  "title": "Backend Engineer, GitLab Orbit",
+  "location": "Remote, Canada; Remote, United States",
+  "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002",
+  "post_url": "",
+  "match_score": 72.0,
+  "matched_skills": [
+    "rest",
+    "typescript"
+  ],
+  "rationale": "Role hits: ['backend engineer']; matched skills (2): rest, typescript.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear gitlab Hiring Team,\n\nI am excited to apply for the Backend Engineer, GitLab Orbit position at gitlab. Based on my experience with rest, typescript, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['backend engineer']; matched skills (2): rest, typescript.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}

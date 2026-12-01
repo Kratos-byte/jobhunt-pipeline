@@ -1,0 +1,26 @@
+{
+  "job_id": "ashby_1a143e7755f2ca72",
+  "source": "ashby",
+  "company": "ramp",
+  "title": "Software Engineer, Android",
+  "location": "New York, NY (HQ)",
+  "apply_url": "https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040/application",
+  "post_url": "",
+  "match_score": 73.0,
+  "matched_skills": [
+    "react",
+    "sql",
+    "typescript"
+  ],
+  "rationale": "Role hits: ['software engineer']; matched skills (3): react, sql, typescript.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear ramp Hiring Team,\n\nI am excited to apply for the Software Engineer, Android position at ramp. Based on my experience with react, sql, typescript, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['software engineer']; matched skills (3): react, sql, typescript.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}

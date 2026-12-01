@@ -1,0 +1,28 @@
+{
+  "job_id": "remotive_1f54682005625a7a",
+  "source": "remotive",
+  "company": "Fluence International, Inc.",
+  "title": "Full-Stack Developer",
+  "location": "Worldwide",
+  "apply_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+  "post_url": "",
+  "match_score": 90.6,
+  "matched_skills": [
+    "docker",
+    "javascript",
+    "react",
+    "rest",
+    "typescript"
+  ],
+  "rationale": "Role hits: ['full-stack']; matched skills (5): docker, javascript, react, rest, typescript.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear Fluence International, Inc. Hiring Team,\n\nI am excited to apply for the Full-Stack Developer position at Fluence International, Inc.. Based on my experience with docker, javascript, react, rest, typescript, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['full-stack']; matched skills (5): docker, javascript, react, rest, typescript.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}
