@@ -1,0 +1,71 @@
+{
+  "db_path": "data/pipeline.db",
+  "interval_minutes": 180,
+  "candidate": {
+    "resume_path": "sample_resume.md",
+    "full_name": "Alex Rivera",
+    "email": "alex.rivera@example.com",
+    "phone": "+1-555-0199",
+    "linkedin_url": "https://linkedin.com/in/alexrivera",
+    "github_url": "https://github.com/alexrivera",
+    "portfolio_url": "https://alexrivera.dev",
+    "target_roles": [
+      "software engineer",
+      "software engineering intern",
+      "backend",
+      "full stack",
+      "ai engineer",
+      "machine learning",
+      "intern"
+    ],
+    "preferred_locations": [
+      "remote",
+      "united states",
+      "san francisco",
+      "new york"
+    ],
+    "excluded_keywords": [
+      "staff",
+      "principal",
+      "director",
+      "vp ",
+      "10+ years"
+    ],
+    "internships_only": false,
+    "min_match_score": 55.0
+  },
+  "sources": {
+    "greenhouse_boards": [
+      "stripe",
+      "vercel",
+      "figma"
+    ],
+    "lever_boards": [],
+    "ashby_boards": [
+      "linear",
+      "ramp"
+    ],
+    "remotive_categories": [
+      "software-dev"
+    ],
+    "rss_feeds": [],
+    "linked_posts_file": "sample_linked_posts.json",
+    "max_jobs_per_source": 25
+  },
+  "outreach": {
+    "mode": "draft",
+    "daily_email_limit": 15,
+    "max_emails_per_company": 1,
+    "outbox_dir": "data/outbox",
+    "suppression_domains": [],
+    "sender_name": "Alex Rivera",
+    "sender_email": "alex.rivera@example.com",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587
+  },
+  "application": {
+    "mode": "packet",
+    "daily_application_limit": 20,
+    "packets_dir": "data/applications"
+  }
+}

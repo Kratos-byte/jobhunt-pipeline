@@ -1,0 +1,32 @@
+[
+  {
+    "post_url": "https://www.linkedin.com/posts/maya-chen-acmeai-hiring-swe-intern",
+    "post_author": "Maya Chen",
+    "company": "AcmeAI",
+    "company_domain": "acmeai.dev",
+    "title": "Software Engineering Intern (Backend & AI)",
+    "location": "Remote (US)",
+    "apply_url": "https://acmeai.dev/careers/swe-intern",
+    "post_text": "We're hiring a Software Engineering Intern at AcmeAI to build Python, FastAPI, PostgreSQL, Docker, and LLM pipelines with our founding team! Apply at https://acmeai.dev/careers/swe-intern or email me directly at maya@acmeai.dev with your GitHub."
+  },
+  {
+    "post_url": "https://www.linkedin.com/posts/david-kim-novastack-fullstack",
+    "post_author": "David Kim",
+    "company": "NovaStack",
+    "company_domain": "novastack.io",
+    "title": "Full Stack Engineer (TypeScript / React / Python)",
+    "location": "San Francisco, CA / Remote",
+    "apply_url": "https://novastack.io/jobs/fullstack",
+    "post_text": "NovaStack is growing! Looking for a builder strong in TypeScript, React, Next.js, Python, and AWS. Reach out to founders at david@novastack.io."
+  },
+  {
+    "post_url": "https://www.linkedin.com/posts/enterprise-corp-vp-sales",
+    "post_author": "Pat Jordan",
+    "company": "EnterpriseCorp",
+    "company_domain": "enterprisecorp.com",
+    "title": "VP of Enterprise Sales",
+    "location": "London, UK",
+    "apply_url": "https://enterprisecorp.com/careers/vp-sales",
+    "post_text": "Hiring a VP of Enterprise Sales with 15+ years experience. Email pat@enterprisecorp.com."
+  }
+]

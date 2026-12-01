@@ -1,0 +1,114 @@
+{
+  "db_path": "data/pipeline.db",
+  "interval_minutes": 180,
+  "candidate": {
+    "resume_path": "resume.pdf",
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "target_roles": [
+      "software engineer",
+      "software developer",
+      "software engineering intern",
+      "engineering intern",
+      "developer intern",
+      "sde",
+      "sde intern",
+      "full stack",
+      "full-stack",
+      "fullstack",
+      "backend engineer",
+      "backend developer",
+      "frontend engineer",
+      "frontend developer",
+      "node.js",
+      "react",
+      "typescript",
+      "javascript",
+      "web developer"
+    ],
+    "preferred_locations": [
+      "remote",
+      "india",
+      "delhi",
+      "ncr",
+      "gurgaon",
+      "gurugram",
+      "noida",
+      "faridabad",
+      "bengaluru",
+      "bangalore",
+      "hyderabad",
+      "pune",
+      "mumbai",
+      "worldwide"
+    ],
+    "excluded_keywords": [
+      "senior",
+      "sr.",
+      "sr ",
+      "lead",
+      "staff",
+      "principal",
+      "director",
+      "vp ",
+      "head of",
+      "manager",
+      "architect",
+      "accounting",
+      "compliance",
+      "controller",
+      "sales",
+      "marketing",
+      "recruiter",
+      "legal",
+      "counsel",
+      "10+ years",
+      "8+ years",
+      "7+ years",
+      "5+ years"
+    ],
+    "internships_only": false,
+    "min_match_score": 60.0
+  },
+  "sources": {
+    "greenhouse_boards": [
+      "stripe",
+      "vercel",
+      "figma",
+      "gitlab",
+      "coinbase"
+    ],
+    "lever_boards": [],
+    "ashby_boards": [
+      "linear",
+      "ramp",
+      "replit"
+    ],
+    "remotive_categories": [
+      "software-dev"
+    ],
+    "rss_feeds": [],
+    "linked_posts_file": "linked_posts.json",
+    "max_jobs_per_source": 25
+  },
+  "outreach": {
+    "mode": "draft",
+    "daily_email_limit": 15,
+    "max_emails_per_company": 1,
+    "outbox_dir": "data/outbox",
+    "suppression_domains": [],
+    "sender_name": "Devang Rana",
+    "sender_email": "ranadevang9@gmail.com",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587
+  },
+  "application": {
+    "mode": "packet",
+    "daily_application_limit": 20,
+    "packets_dir": "data/applications"
+  }
+}

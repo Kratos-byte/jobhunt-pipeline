@@ -1,0 +1,10 @@
+services:
+  jobhunt:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./resume.pdf:/app/resume.pdf:ro
+      - ./data:/app/data
