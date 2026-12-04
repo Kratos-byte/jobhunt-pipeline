@@ -1,0 +1,25 @@
+{
+  "job_id": "greenhouse_7a773c5ad2258fe2",
+  "source": "greenhouse",
+  "company": "gitlab",
+  "title": "Backend Engineer, Source Code: Repository Services (Ruby) ",
+  "location": "Remote, Canada",
+  "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002",
+  "post_url": "",
+  "match_score": 70.3,
+  "matched_skills": [
+    "ci/cd",
+    "docker"
+  ],
+  "rationale": "Role hits: ['backend engineer']; matched skills (2): ci/cd, docker.",
+  "candidate": {
+    "full_name": "Devang Rana",
+    "email": "ranadevang9@gmail.com",
+    "phone": "+91 7011164267",
+    "linkedin_url": "",
+    "github_url": "https://github.com/Kratos-byte",
+    "portfolio_url": "",
+    "resume_path": "resume.pdf"
+  },
+  "cover_note": "Dear gitlab Hiring Team,\n\nI am excited to apply for the Backend Engineer, Source Code: Repository Services (Ruby)  position at gitlab. Based on my experience with ci/cd, docker, I believe I can contribute immediately to your team.\n\nMatch highlights: Role hits: ['backend engineer']; matched skills (2): ci/cd, docker.\n\nThank you for your time and consideration.\nBest regards,\nDevang Rana\nranadevang9@gmail.com | https://github.com/Kratos-byte"
+}
